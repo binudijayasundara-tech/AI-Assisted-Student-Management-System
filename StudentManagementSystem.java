@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 import java.util.Scanner;
-
+// Updated validation
 public class StudentManagementSystem {
     static class Student {
         int id;
